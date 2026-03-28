@@ -1,5 +1,5 @@
 """
-Seed Ward table from delhiWards.json GeoJSON file.
+Seed Ward table from newdelhiwards.geojson GeoJSON file.
 Computes centroids for each ward for API geo-lookups.
 """
 import json
@@ -32,13 +32,13 @@ def compute_centroid(feature):
 
 
 class Command(BaseCommand):
-    help = "Seed Ward table from delhiWards.json"
+    help = "Seed Ward table from newdelhiwards.geojson"
 
     def handle(self, *args, **options):
         # Find GeoJSON file
         base = Path(__file__).resolve().parent.parent.parent.parent
-        candidates = [base / "delhiWards.json", base.parent / "delhiWards.json",
-                      base.parent / "public" / "delhiWards.json"]
+        candidates = [base / "newdelhiwards.geojson", base.parent / "newdelhiwards.geojson",
+                      base.parent / "public" / "newdelhiwards.geojson"]
 
         geojson = None
         for path in candidates:
@@ -49,7 +49,7 @@ class Command(BaseCommand):
                 break
 
         if not geojson:
-            self.stderr.write(self.style.ERROR(f"delhiWards.json not found. Tried: {[str(p) for p in candidates]}"))
+            self.stderr.write(self.style.ERROR(f"newdelhiwards.geojson not found. Tried: {[str(p) for p in candidates]}"))
             return
 
         features = geojson.get("features", [])

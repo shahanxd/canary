@@ -140,7 +140,8 @@ function DetailPanel() {
     const apiKey = import.meta.env.VITE_OPENROUTER_API_KEY;
 
 
-    // untested Models: "meta-llama/llama-3.2-3b-instruct:free";
+    // untested Models: 
+    // "meta-llama/llama-3.2-3b-instruct:free";
     // "meta-llama/llama-3.3-70b-instruct:free";
     // "google/gemma-3-27b-it:free";
     // "google/gemma-3-12b-it:free";
@@ -149,7 +150,7 @@ function DetailPanel() {
     // "google/gemma-3n-e2b-it:free";
     
 
-    const model = "nvidia/nemotron-3-super-120b-a12b:free";//"nvidia/nemotron-3-super-120b-a12b:free";//"nvidia/nemotron-3-nano-30b-a3b:free";'arcee-ai/trinity-large-preview:free';//"stepfun/step-3.5-flash:free"; 
+    const model = "nvidia/nemotron-3-nano-30b-a3b:free";//"nvidia/nemotron-3-super-120b-a12b:free"; 15.9 //"nvidia/nemotron-3-nano-30b-a3b:free";'arcee-ai/trinity-large-preview:free';//"stepfun/step-3.5-flash:free"; 
 
     if (!apiKey) {
       return fallbackLocalReply(question);

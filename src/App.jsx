@@ -31,7 +31,7 @@ function App() {
 
       // Only load GeoJSON on first call
       if (isInitial) {
-        const geoRes = await fetch('/delhiWards.json');
+        const geoRes = await fetch('/newdelhiwards.geojson');
         if (!geoRes.ok) throw new Error(`GeoJSON load failed: ${geoRes.status}`);
         const geojson = await geoRes.json();
         const [wardList, hotspots, cityTrend, sourceMapData] = await Promise.all(fetches);

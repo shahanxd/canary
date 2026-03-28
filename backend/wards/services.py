@@ -627,11 +627,11 @@ def get_reports_for_map():
 @lru_cache(maxsize=1)
 def load_geojson():
     candidates = [
-        Path(__file__).resolve().parent.parent / "public" / "delhiWards.json",
-        Path(__file__).resolve().parent.parent / "delhiWards.json",
+        Path(__file__).resolve().parent.parent / "public" / "newdelhiwards.geojson",
+        Path(__file__).resolve().parent.parent / "newdelhiwards.geojson",
     ]
     for path in candidates:
         if path.exists():
             with open(path, "r") as f:
                 return json.load(f)
-    raise FileNotFoundError(f"delhiWards.json not found. Tried: {[str(p) for p in candidates]}")
+    raise FileNotFoundError(f"newdelhiwards.geojson not found. Tried: {[str(p) for p in candidates]}")

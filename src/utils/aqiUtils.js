@@ -9,12 +9,12 @@ function seededRandom(seed) {
 
 // AQI color scale
 const AQI_TIERS = [
-  { max: 50, label: 'Good', color: '#22c55e', bg: 'rgba(34,197,94,0.15)', textColor: '#22c55e' },
-  { max: 100, label: 'Satisfactory', color: '#84cc16', bg: 'rgba(132,204,22,0.15)', textColor: '#84cc16' },
-  { max: 200, label: 'Moderate', color: '#eab308', bg: 'rgba(234,179,8,0.15)', textColor: '#eab308' },
+  { max: 50, label: 'Good', color: '#008932', bg: 'rgba(34,197,94,0.15)', textColor: '#22c55e' },
+  { max: 100, label: 'Satisfactory', color: '#69af00', bg: 'rgba(132,204,22,0.15)', textColor: '#84cc16' },
+  { max: 200, label: 'Moderate', color: '#fffb00', bg: 'rgba(234,179,8,0.15)', textColor: '#fffb00' },
   { max: 300, label: 'Poor', color: '#f97316', bg: 'rgba(249,115,22,0.15)', textColor: '#f97316' },
   { max: 400, label: 'Very Poor', color: '#ef4444', bg: 'rgba(239,68,68,0.15)', textColor: '#ef4444' },
-  { max: 500, label: 'Severe', color: '#991b1b', bg: 'rgba(153,27,27,0.25)', textColor: '#fca5a5' },
+  { max: 500, label: 'Severe', color: '#ff0000', bg: 'rgba(153,27,27,0.25)', textColor: '#ff0000' },
 ];
 
 export function getAqiTier(aqi) {
